@@ -1,0 +1,4 @@
+[Discourse](http://www.discourse.org) will be perfect for user self-help and community building.
+
+* Replace some/all LSST DM mailing lists? You can use Discourse via email, [but apparently there are still issues](http://discuss-stewardship.icann.org/t/what-email-features-are-currently-supported-in-discourse/132). I'd much rather have this than mailing lists though since the Discourse archives will probably be much easier to use.
+* [Which hosting plan?](https://payments.discourse.org/buy/) Entirely self hosted? Host on Digital Ocean? or Pay for a fully hosted Discourse install?
