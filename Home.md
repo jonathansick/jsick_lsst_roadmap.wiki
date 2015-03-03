@@ -1,3 +1,4 @@
 @jonathansick's LSST work roadmap
 
 * [Documentation Architecture](https://github.com/jonathansick/jsick_lsst_roadmap/wiki/Documentation-Architecture)
+* [Discourse](https://github.com/jonathansick/jsick_lsst_roadmap/wiki/Discourse)
