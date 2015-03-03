@@ -1,0 +1,72 @@
+# Plans
+
+## Basic Documentation Platform
+
+- [Sphinx](http://sphinx-doc.org).
+- Build Sphinx/docutils extensions to provide new restructured text *roles* and *directives* to automate content assembly (e.g., links to JIRA tickets, linking into github history, etc.)
+- [doxygen](http://www.stack.nl/~dimitri/doxygen/) for C++ API extraction
+- [breath](http://breathe.readthedocs.org/en/latest/) to bridge doxygen XML into Sphinx
+- [numpydoc](https://pypi.python.org/pypi/numpydoc) for python docstrings. *This implies changing the python documentation stardard*. (An alternative is the Google docstring format, via [Napoleon.](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/))
+- We *can't* use Read the Docs since the LSST stack isn't compatible with their build system. **We need to build our own build system and server for documentation.** We should still keep RTD's idea of making multiple versions of the documentation easily accessible. This means having some REST API for documentation version discovery. Developers should also be able to trigger documentation builds, either locally or on the documentation server.
+
+
+## Nice things the documentation system should also have
+
+- **ipython notebooks.**Tutorials should be downloadable ipython notebooks, but also be beautifully/consistently rendered sphinx pages.
+- **CI.** All code examples, be they ipython notebooks or inlined code fragments should be continuously integrated (tested)
+- **Custom responsive layout for LSST.** This will be built with Sass/Susy and managed with JS build tools like Grunt/Gulp and Bower. In the beginning we can use the [RTD theme](http://docs.readthedocs.org/en/latest/theme.html), but LSST ought to have its own.
+- Static analysis for the template Sass/HTML/JavaScript. [Use Hound.](https://houndci.com)
+- **Static analysis for the prose:** have a linter for words we don't use (e.g. 'calibrate,' not 'detrend'). See also the *English style guide*.
+- **An English style guide.** This sounds like it shouldn't be necessary, but I'm convinced it will be crucial for creating unified documentation. This will cover things such as tone, words to use or not, etc.. See the books [Nicely Said](http://www.nicelysaid.co) for background on this field. As an example, [MailChimp has an amazing Voice and Tone style guide](http://voiceandtone.com).
+- **Documentation templates.** If documenting a part of the stack is as easy as filling in the blanks, documentation will be much easier for *everyone* to effectively contribute to.
+- **A visual style guide.** The *LSST DM Guide* is, and will be, one of many LSST sites. We ought to set up a basic visual language of typefaces, colors, etc. to provide continuity across LSST sites.
+
+# Unsolved Problems
+
+## What goes where?
+
+Ideally we want documentation to be tied into the source code so that developers will be more likely to keep documentation up to date. More specifically, in each commit the documentation should be considered up-to-date. The downside of this is that it may make the information architecture more difficult. We need to fundamentally figure out what information belongs where.
+
+## The Python layer
+
+We need Python API documentation, but this Python largely exists only through SWIG. The result are unpythonic APIs.
+
+- Structures aren't python structures
+- python magics like __repr__() don't work
+- In an interactive python shell or ipython notebook, the Python docstrings are the first line of documentation; this currently is not useful.
+
+One of my main-takeaways from visiting Tucson and UW is that this *could* be a big problem for the mainstream adoption of the LSST stack.
+
+My idea is to wrap the SWIG wrappers with bespoke, hand-crafted Python functions and classes. We'll make these wrappers pythonic and have proper docstrings. It will be these wrappers that the user perceives as the Python layer of the LSST stack.
+
+# Reference
+
+## Video by Jacob Kaplan Moss
+
+[Writing Great Documentation](http://pyvideo.org/video/403/pycon-2011--writing-great-documentation).
+
+Summary of points
+
+- Why read documentation? There are many disparate users from newbies to experienced users
+  - **First contact**: new users
+  - **Ongoing eduction** for new and existing users
+  - **Support** for existing users
+  - **Troubleshooting** for frustrated users
+  - **Internals** for developers
+  - **Reference** for everyone. Tables, APIs, etc..
+- Having multiple users means that documentation needs to be pitched specifically to those groups. *Everything needs to be documented multiple times*.
+- What should we document?
+  1. Tutorials. Needs to provide win within 30 minutes. But not too easy—don't sugar coat the truth. It should provide a realistic feel for the software.
+  2. Topical Guides. For comprehensive understanding.
+  3. Reference. Be absolutely complete for *all* public APIs. Jacob says the documentation should be written by people, not automatically generated.
+  4. Troubleshooting. FAQs should be FA.
+- Documentation is fractal. The tutorial/guide/reference/troubleshooting pattern occurs at each level of the documentation. See also [Jeff Osler-Nixon's 2010 OSCON talk](http://www.oscon.com/oscon2010/public/schedule/detail/14000)
+
+|          | Tutorials                  | Topic Guides          | Reference             | Trouble-shooting |
+| -------  | -------------------------- | --------------------- | --------------------- | ---------------- |
+| Project  | Tutorials, Getting started | Guides; how-to        | APIs; indexes; search | FAQs, KB         |
+| Document | Intro material             | How-to guides         | See also, next steps  | Notes, warnings  |
+| Section  | Overview                   | Tasks, examples       | Cross-ref             | Common pitfalls  |
+| Element  | Examples                   | Detailed instructions | Cross-ref; api ref    | 'If it failed..' |
+
+
