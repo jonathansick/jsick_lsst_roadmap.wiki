@@ -7,7 +7,7 @@
 - [doxygen](http://www.stack.nl/~dimitri/doxygen/) for C++ API extraction
 - [breath](http://breathe.readthedocs.org/en/latest/) to bridge doxygen XML into Sphinx
 - [numpydoc](https://pypi.python.org/pypi/numpydoc) for python docstrings. *This implies changing the python documentation stardard*. (An alternative is the Google docstring format, via [Napoleon.](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/))
-- We *can't* use Read the Docs since the LSST stack isn't compatible with their build system. **We need to build our own build system and server for documentation.** We should still keep RTD's idea of making multiple versions of the documentation easily accessible. This means having some REST API for documentation version discovery. Developers should also be able to trigger documentation builds, either locally or on the documentation server.
+- We *can't* use Read the Docs since the LSST stack isn't compatible with their build system. **We need to make our own build system and server for documentation.** We should still keep RTD's idea of making multiple versions of the documentation easily accessible. This means having some REST API for documentation version discovery. Developers should also be able to trigger documentation builds, either locally or on the documentation server. Documentation builds should be separate from software builds.
 
 
 ## Nice things the documentation system should also have
@@ -15,7 +15,7 @@
 - **ipython notebooks.**Tutorials should be downloadable ipython notebooks, but also be beautifully/consistently rendered sphinx pages.
 - **CI.** All code examples, be they ipython notebooks or inlined code fragments should be continuously integrated (tested)
 - **Custom responsive layout for LSST.** This will be built with Sass/Susy and managed with JS build tools like Grunt/Gulp and Bower. In the beginning we can use the [RTD theme](http://docs.readthedocs.org/en/latest/theme.html), but LSST ought to have its own.
-- Static analysis for the template Sass/HTML/JavaScript. [Use Hound.](https://houndci.com)
+- **Static analysis for the template Sass/HTML/JavaScript styles.** [Use Hound.](https://houndci.com)
 - **Static analysis for the prose:** have a linter for words we don't use (e.g. 'calibrate,' not 'detrend'). See also the *English style guide*.
 - **An English style guide.** This sounds like it shouldn't be necessary, but I'm convinced it will be crucial for creating unified documentation. This will cover things such as tone, words to use or not, etc.. See the books [Nicely Said](http://www.nicelysaid.co) for background on this field. As an example, [MailChimp has an amazing Voice and Tone style guide](http://voiceandtone.com).
 - **Documentation templates.** If documenting a part of the stack is as easy as filling in the blanks, documentation will be much easier for *everyone* to effectively contribute to.
