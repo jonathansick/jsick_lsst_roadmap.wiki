@@ -13,7 +13,7 @@
 ## Nice things the documentation system should also have
 
 - **ipython notebooks.**Tutorials should be downloadable ipython notebooks, but also be beautifully/consistently rendered sphinx pages.
-- **CI.** All code examples, be they ipython notebooks or inlined code fragments should be continuously integrated (tested)
+- **CI.** All code examples, be they ipython notebooks or inlined code fragments, should be continuously integrated (tested).
 - **Custom responsive layout for LSST.** This will be built with Sass/Susy and managed with JS build tools like Grunt/Gulp and Bower. In the beginning we can use the [RTD theme](http://docs.readthedocs.org/en/latest/theme.html), but LSST ought to have its own.
 - **Static analysis for the template Sass/HTML/JavaScript styles.** [Use Hound.](https://houndci.com)
 - **Static analysis for the prose:** have a linter for words we don't use (e.g. 'calibrate,' not 'detrend'). See also the *English style guide*.
@@ -41,9 +41,7 @@ My idea is to wrap the SWIG wrappers with bespoke, hand-crafted Python functions
 
 # Reference
 
-## Video by Jacob Kaplan Moss
-
-[Writing Great Documentation](http://pyvideo.org/video/403/pycon-2011--writing-great-documentation).
+## Jacob Kaplan Moss: [Writing Great Documentation](http://pyvideo.org/video/403/pycon-2011--writing-great-documentation).
 
 Summary of points
 
