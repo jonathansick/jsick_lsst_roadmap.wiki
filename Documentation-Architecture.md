@@ -2,12 +2,14 @@
 
 ## Basic Documentation Platform
 
-- [Sphinx](http://sphinx-doc.org).
-- Build Sphinx/docutils extensions to provide new restructured text *roles* and *directives* to automate content assembly (e.g., links to JIRA tickets, linking into github history, etc.)
+- [Sphinx](http://sphinx-doc.org). This is the best tool out there and let's us build Sphinx/docutils extensions to provide new restructured text *roles* and *directives* to automate content assembly (e.g., links to JIRA tickets, linking into github history, arxiv.org, ADS, etc.)
 - [doxygen](http://www.stack.nl/~dimitri/doxygen/) for C++ API extraction
 - [breath](http://breathe.readthedocs.org/en/latest/) to bridge doxygen XML into Sphinx
 - [numpydoc](https://pypi.python.org/pypi/numpydoc) for python docstrings. *This implies changing the python documentation stardard*. (An alternative is the Google docstring format, via [Napoleon.](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/))
-- We *can't* use Read the Docs since the LSST stack isn't compatible with their build system. **We need to make our own build system and server for documentation.** We should still keep RTD's idea of making multiple versions of the documentation easily accessible. This means having some REST API for documentation version discovery. Developers should also be able to trigger documentation builds, either locally or on the documentation server. Documentation builds should be separate from software builds.
+- We *can't* use Read the Docs since the LSST stack isn't compatible with their build system. **We need to make our own build system and server for documentation.** We should still keep RTD's idea of making multiple versions of the documentation easily accessible.
+  * Provide a REST API for documentation version discovery.
+  * Developers should also be able to trigger documentation builds, either locally or on the documentation server.
+  * Documentation builds should be separate from software builds.
 
 
 ## Nice things the documentation system should also have
@@ -20,6 +22,8 @@
 - **An English style guide.** This sounds like it shouldn't be necessary, but I'm convinced it will be crucial for creating unified documentation. This will cover things such as tone, words to use or not, etc.. See the books [Nicely Said](http://www.nicelysaid.co) for background on this field. As an example, [MailChimp has an amazing Voice and Tone style guide](http://voiceandtone.com).
 - **Documentation templates.** If documenting a part of the stack is as easy as filling in the blanks, documentation will be much easier for *everyone* to effectively contribute to.
 - **A visual style guide.** The *LSST DM Guide* is, and will be, one of many LSST sites. We ought to set up a basic visual language of typefaces, colors, etc. to provide continuity across LSST sites.
+- The documentatiom must be citable, so we should provide citation guidelines.
+- A user should be able to report issues with the docs from the docs. For example, one could highlight a passage, an icon appears that lets the user fill out a form to quickly submit a ticket to revise the docs.
 
 # Unsolved Problems
 
