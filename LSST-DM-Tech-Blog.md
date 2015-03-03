@@ -20,3 +20,5 @@ We could use Ghost or more barebones static site generators such as Jekyll (ruby
 One thing I'd love to have is the ability to submit posts as ipython notebooks in addition to RST or markdown documents. This would make it easy to document code examples, and then provide the user with something they can hack and extend.
 
 Another thing I'd love to do is borrow the continuous integration tech we'll build for the documentation system and use it to also check the ipython notebook posts. Then at the very least we could show a warning via JavaScript when a particular post is no longer compatible with the mainline or versioned releases.
+
+Each blog post should be citable with a DOI and bibtex suggestion.
