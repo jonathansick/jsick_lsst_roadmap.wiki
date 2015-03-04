@@ -29,7 +29,7 @@
 
 ## What goes where?
 
-Ideally we want documentation to be tied into the source code so that developers will be more likely to keep documentation up to date. More specifically, in each commit the documentation should be considered up-to-date. The downside of this is that it may make the information architecture more difficult. We need to fundamentally figure out what information belongs where.
+Ideally we want documentation to be tied into the source code so that developers will be more likely to keep documentation up to date. More specifically, in each commit the documentation should be considered up-to-date. The downside of this is that it may make the information architecture more difficult. We need to fundamentally figure out what information belongs where. See also Jacob Kaplan Moss' talk on documentation. He suggests that each good documentation is fractal and that a pattern of Tutorials              -Topic Guides-Reference-Trouble-shooting should exist at each hierarchical level of the documentation.
 
 ## The Python layer
 
@@ -43,6 +43,10 @@ We need Python API documentation, but this Python largely exists only through SW
 One of my main-takeaways from visiting Tucson and UW is that this *could* be a big problem for the mainstream adoption of the LSST stack.
 
 My idea is to wrap the SWIG wrappers with bespoke, hand-crafted Python functions and classes. We'll make these wrappers pythonic and have proper docstrings *(Or drop SWIG and write the C++ wrappers by hand.)*.  It will be these wrappers that the user perceives as the Python layer of the LSST stack. This initiative would be de-coupled from the documentation effort, however, I see it being a critical design element of the docs and a long-term solution for stack usability.
+
+In the docs, I imagine having a python documentation environment, and a C++ documentation environment. It should be possible for a Python user to never have to look at the C++ documentation. At the same time, the relationship between the layers shouldn't be obfuscated; documentation for a Python class/method/function/etc should always have a link to the corresponding C++ documentation.
+
+I saw the GalSim folks grappling with this [in an Issue](https://github.com/GalSim-developers/GalSim/issues/160). Clearly this needs to be solved.
 
 # Notes from talks and blog posts
 
@@ -69,4 +73,3 @@ My idea is to wrap the SWIG wrappers with bespoke, hand-crafted Python functions
 | Document | Intro material             | How-to guides         | See also, next steps  | Notes, warnings  |
 | Section  | Overview                   | Tasks, examples       | Cross-ref             | Common pitfalls  |
 | Element  | Examples                   | Detailed instructions | Cross-ref; api ref    | 'If it failed..' |
-
