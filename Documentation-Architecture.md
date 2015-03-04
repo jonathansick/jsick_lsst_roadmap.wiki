@@ -5,7 +5,7 @@
 - [Sphinx](http://sphinx-doc.org). This is the best tool out there. Sphinx is extremely configurable and lets us build Sphinx/docutils extensions to provide new restructured text *roles* and *directives* to automate content assembly (e.g., links to JIRA tickets, linking into github history, arxiv.org, ADS, etc.)
 - [doxygen](http://www.stack.nl/~dimitri/doxygen/) for C++ API extraction
 - [breath](http://breathe.readthedocs.org/en/latest/) to bridge doxygen XML into Sphinx
-- [numpydoc](https://pypi.python.org/pypi/numpydoc) for python docstrings. *This implies changing the python documentation stardard*. (An alternative is the Google docstring format, via [Napoleon.](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/))
+- [numpydoc](https://pypi.python.org/pypi/numpydoc) for python docstrings. *This implies changing the python documentation stardard*. (An alternative is the Google docstring format, via [Napoleon.](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/)). **Note that this won't be an initial requirement of the documentation system.** The first iterations of the Sphinx documentation will use the doxygen docstrings currently used by the stack.
 - We *can't* use Read the Docs since the LSST stack isn't compatible with their build system. **We need to make our own build system and server for documentation.** We should still keep RTD's idea of making multiple versions of the documentation easily accessible.
   * Provide a REST API for documentation version discovery.
   * Developers should also be able to trigger documentation builds, either locally or on the documentation server. GitHub hooks?
@@ -37,17 +37,16 @@ We need Python API documentation, but this Python largely exists only through SW
 
 - Structures aren't python structures
 - python magics like __repr__() don't work
+- A strictly Python stack user often needs to read C++ documentation, which can be confusing.
 - In an interactive python shell or ipython notebook, the Python docstrings are the first line of documentation; this currently is not useful.
 
 One of my main-takeaways from visiting Tucson and UW is that this *could* be a big problem for the mainstream adoption of the LSST stack.
 
-My idea is to wrap the SWIG wrappers with bespoke, hand-crafted Python functions and classes. We'll make these wrappers pythonic and have proper docstrings. It will be these wrappers that the user perceives as the Python layer of the LSST stack.
+My idea is to wrap the SWIG wrappers with bespoke, hand-crafted Python functions and classes. We'll make these wrappers pythonic and have proper docstrings *(Or drop SWIG and write the C++ wrappers by hand.)*.  It will be these wrappers that the user perceives as the Python layer of the LSST stack. This initiative would be de-coupled from the documentation effort, however, I see it being a critical design element of the docs and a long-term solution for stack usability.
 
-# Reference
+# Notes from talks and blog posts
 
 ## Jacob Kaplan Moss: [Writing Great Documentation](http://pyvideo.org/video/403/pycon-2011--writing-great-documentation).
-
-Summary of points
 
 - Why read documentation? There are many disparate users from newbies to experienced users
   - **First contact**: new users
@@ -70,5 +69,4 @@ Summary of points
 | Document | Intro material             | How-to guides         | See also, next steps  | Notes, warnings  |
 | Section  | Overview                   | Tasks, examples       | Cross-ref             | Common pitfalls  |
 | Element  | Examples                   | Detailed instructions | Cross-ref; api ref    | 'If it failed..' |
-
 
