@@ -1,0 +1,1 @@
+Some documentation will be versioned (e.g., to stack release). Some documentation should only ever reflect current reality (e.g., services). These two documentation models need to be compatible with each other (e.g., so that versioned API docs *always* point to current information about a web service). How can we accomplish this? How can be make evergreen versioned documentation?
