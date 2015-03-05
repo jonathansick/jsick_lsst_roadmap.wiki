@@ -24,12 +24,20 @@ The things we make and say, either through software, data, formal documentation 
 
 The solution is to use [http://zenodo.org](). They provide the archival service that ensures what we publish will always be available. In principle one could obtain the blog/docs source from the Zenodo archive, but Zenodo will (I believe) also re-direct readers to the URL of our publication.
 
+We could also created a 'curated community' of LSST to make a de-facto repository for LSST blog posts, docs or presentations.
+
 # Sketch of a citation workflow
 
 Zenodo has a [REST API](https://zenodo.org/dev#restapi-res), meaning that we can build a 'publishing' tool for the blog and docs that mostly automates DOI assignment.
 
 For both the blog and published docs we probably want to embed the DOI string right into the source files since we're (probably) using static file hosting. We can get such a DOI *before publishing* by using the `prereserve_doi` field in the deposition metadata. This will yield the DOI string that our tool can either write into the header YAML of a blog post, some field in the docs metadata. Once the source files are 'baked' we publish the blog/docs to the web and call the Zenodo publish API with our pre-reserved DOI.
 
+# Possible Issues with Zenodo
+
 ## Where does the Zenodo URL go?
 
 In `@exoplaneteer`'s example, the Zenodo DOI URL goes to the Zenodo page with the archival repository. The link to the original publication URL is hidden in the content description. It would be good if the link to the original publication were more prominent, or better yet, if the reader could be redirected straight to the original publication.
+
+## Content is Screened by Zenodo
+
+Only research-related content can be stored by Zenodo. It's possible that some blog posts may not be considered 'research.'
