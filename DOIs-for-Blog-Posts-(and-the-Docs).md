@@ -41,3 +41,8 @@ In `@exoplaneteer`'s example, the Zenodo DOI URL goes to the Zenodo page with th
 ## Content is Screened by Zenodo
 
 Only research-related content can be stored by Zenodo. It's possible that some blog posts may not be considered 'research.'
+
+## Getting it into ADS
+
+- [Manually submit abstracts to ADS](http://adsabs.harvard.edu/adsfeedback/submit_abstract.html)
+- Get ADS to automatically ingest content from a Zenodo Curated group?
