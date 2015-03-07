@@ -11,7 +11,7 @@ I see the blog has being similar in spirit to the tech blogs run by a lot of com
 
 * [GitHub](https://github.com/blog). Zach Holman [wrote about how GitHub uses GitHub to write their blog](http://zachholman.com/posts/how-github-writes-blog-posts/). I like the rule that whoever makes a feature gets to write the blog post about it. This [Gist shows the types of CI testing that GitHub does on their blog](https://gist.github.com/holman/4bd27ba3950ee2ee79c3).
 * [Etsy](https://codeascraft.com)
-* [Thoughtbot](https://robots.thoughtbot.com)
+* [Thoughtbot](https://robots.thoughtbot.com). They also [wrote about their blogging workflow](https://robots.thoughtbot.com/blog-in-markdown-deploy-with-webhooks), (markdown and webhooks).
 
 
 
