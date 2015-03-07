@@ -9,9 +9,11 @@ LSST DM should have a tech blog, apart from the last.org blog. This blog will be
 
 I see the blog has being similar in spirit to the tech blogs run by a lot of companies, such as
 
-* [GitHub](https://github.com/blog)
+* [GitHub](https://github.com/blog). Zach Holman [wrote about how GitHub uses GitHub to write their blog](http://zachholman.com/posts/how-github-writes-blog-posts/). I like the rule that whoever makes a feature gets to write the blog post about it.
 * [Etsy](https://codeascraft.com)
 * [Thoughtbot](https://robots.thoughtbot.com)
+
+
 
 # Implementation
 
