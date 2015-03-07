@@ -36,7 +36,7 @@ Ideally we want documentation to be tied into the source code so that developers
 We need Python API documentation, but this Python largely exists only through SWIG. The result are unpythonic APIs.
 
 - Structures aren't python structures
-- python magics like __repr__() don't work
+- Python magics like `__repr__()` don't work
 - A strictly Python stack user often needs to read C++ documentation, which can be confusing.
 - In an interactive python shell or ipython notebook, the Python docstrings are the first line of documentation; this currently is not useful.
 
