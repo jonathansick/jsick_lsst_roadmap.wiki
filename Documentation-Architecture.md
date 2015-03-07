@@ -55,7 +55,9 @@ From HipChat:
 > [Mar-6 7:37 PM] K-T Lim: The sets of people that are installing sims, qserv, and the Science Pipelines may be highly disjoint.
 > [Mar-6 7:42 PM] K-T Lim: Also I think it's actually good that each product has its own installation and dependency documentation.  We shouldn't try to put all the sims and qserv stuff on the Science Pipelines/LSST Stack/LSWUG Confluence page.
 
-I imagine some sort of Docs landing page that direct users to documentation for a specific 'product'. Each product gets its own versioning, and probably even source repo. However, we need to work out a system such that the documentation can reliably be interlinked. For example the user guide for a web front end will always reflect the 'live' product. So if it needs to link to a documentation page in the stack, should we by default link to the docs for the current git master of the stack?
+I imagine some sort of Docs landing page that directs users to documentation for a specific 'product'. Each product gets its own versioning, and probably even its own documentation source repo. However, we need to work out a system such that the documentation can reliably be interlinked. For example the user guide for a web service will always reflect the 'live' product. So if it needs to link to a documentation page in the DM stack, should we by default link to the docs for the current git master of the stack?
+
+The [OpenStack docs](http://docs.openstack.org) may be a good example of how to document a project with many separate products.
 
 # Notes from talks and blog posts
 
