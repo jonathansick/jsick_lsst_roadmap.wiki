@@ -59,6 +59,10 @@ I imagine some sort of Docs landing page that directs users to documentation for
 
 The [OpenStack docs](http://docs.openstack.org) may be a good example of how to document a project with many separate products.
 
+# Links
+
+- [The literate python system made by Brian Slatkin for his book](https://github.com/bslatkin/pyliterate)
+
 # Notes from talks and blog posts
 
 ## Jacob Kaplan Moss: [Writing Great Documentation](http://pyvideo.org/video/403/pycon-2011--writing-great-documentation).
