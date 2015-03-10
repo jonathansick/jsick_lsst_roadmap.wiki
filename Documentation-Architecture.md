@@ -22,8 +22,9 @@
 - **An English style guide.** This sounds like it shouldn't be necessary, but I'm convinced it will be crucial for creating unified documentation. This will cover things such as tone, words to use or not, etc.. See the book [Nicely Said](http://www.nicelysaid.co) for background on this field. As an example, [MailChimp has an amazing Voice and Tone style guide](http://voiceandtone.com).
 - **Documentation templates.** If documenting a part of the stack is as easy as filling in the blanks, documentation will be much easier for *everyone* to effectively contribute to.
 - **A visual style guide.** The *LSST DM Guide* is, and will be, one of many LSST sites. We ought to set up a basic visual language of typefaces, colors, etc. to provide continuity across LSST sites.
-- The documentatiom must be citable, so we should provide citation guidelines.
-- A user should be able to report issues with the docs from the docs. For example, one could highlight a passage, an icon appears that lets the user fill out a form to quickly submit a ticket to revise the docs.
+- **Crowd sourcing improvements.** A user should be able to report issues with the docs from the docs. For example, one could highlight a passage, an icon appears that lets the user fill out a form to quickly submit a ticket to revise the docs.
+- **Citation guidance.** Stack documentation should make it clear how to cite both the stack as a whole, and the individual algorithms inside the stack.
+    - The documentatiom itself must be citable, so we should provide citation guidelines.
 
 # Unsolved Problems
 
