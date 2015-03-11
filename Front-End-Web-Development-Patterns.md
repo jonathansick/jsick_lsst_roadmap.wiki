@@ -5,6 +5,7 @@ This page is a collection of the tools and practices I'd like to use for the doc
 ## CSS
 
 - [More Transparent UI code with Namespaces](http://csswizardry.com/2015/03/more-transparent-ui-code-with-namespaces/)
+- [CSS Guidelines by Harry Roberts](http://cssguidelin.es)
 
 # Misc. Links
 
