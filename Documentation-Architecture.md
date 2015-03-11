@@ -63,6 +63,8 @@ The [OpenStack docs](http://docs.openstack.org) may be a good example of how to 
 # Links
 
 - [The literate python system made by Brian Slatkin for his book](https://github.com/bslatkin/pyliterate)
+- [ipython notebooks to markdown with ipymd](https://github.com/rossant/ipymd)
+- [Slate API documentation system (beautiful!)](http://tripit.github.io/slate/?shell#introduction)
 
 # Notes from talks and blog posts
 
