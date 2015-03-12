@@ -65,6 +65,8 @@ The [OpenStack docs](http://docs.openstack.org) may be a good example of how to 
 - [The literate python system made by Brian Slatkin for his book](https://github.com/bslatkin/pyliterate)
 - [ipython notebooks to markdown with ipymd](https://github.com/rossant/ipymd)
 - [Slate API documentation system (beautiful!)](http://tripit.github.io/slate/?shell#introduction)
+- [O'Reilly: Workflow for authorizing with ipython notebooks (Atlas)](http://odewahn.github.io/publishing-workflows-for-jupyter)
+- [O'Reilly Atlas technical writing/editing/publishing platform](https://atlas.oreilly.com)
 
 # Notes from talks and blog posts
 
