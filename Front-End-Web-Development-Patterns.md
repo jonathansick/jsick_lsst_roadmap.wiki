@@ -11,3 +11,4 @@ This page is a collection of the tools and practices I'd like to use for the doc
 
 - [Fontend Tools](https://github.com/moklick/frontend-stuff)
 - [Gulp Plugins](https://github.com/Pestov/essential-gulp-plugins/blob/master/README.md)
+- [Implementing Responsive Images. Web Ahead #99](http://thewebahead.net/99)
