@@ -10,3 +10,4 @@ This page is a collection of the tools and practices I'd like to use for the doc
 # Misc. Links
 
 - [Fontend Tools](https://github.com/moklick/frontend-stuff)
+- [Gulp Plugins](https://github.com/Pestov/essential-gulp-plugins/blob/master/README.md)
