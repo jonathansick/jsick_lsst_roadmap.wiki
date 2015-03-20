@@ -18,6 +18,7 @@ This page is a collection of the tools and practices I'd like to use for the doc
 - [Gulp Plugins](https://github.com/Pestov/essential-gulp-plugins/blob/master/README.md)
 - [Implementing Responsive Images. Web Ahead #99](http://thewebahead.net/99)
 - [Web technology review for SUI](https://confluence.lsstcorp.org/display/DM/Web+Technologies)
+- [Use BrowserSync.io in a Gulp toolchain for cross-device testing](http://www.browsersync.io)
 
 # Testing
 
