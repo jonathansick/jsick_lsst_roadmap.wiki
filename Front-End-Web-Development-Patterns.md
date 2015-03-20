@@ -12,6 +12,13 @@ This page is a collection of the tools and practices I'd like to use for the doc
 - [Flexbox... using it for cards interface?](http://www.chriswrightdesign.com/experiments/using-flexbox-today/)
 - [initial scale=1](https://css-tricks.com/probably-use-initial-scale1/)
 
+# JavaScript
+
+- [type.js](http://typejs.org)
+- Descender-aware underlines
+  * [SmartUnderlines](https://eager.io/showcase/SmartUnderline/)
+  * [underline.js](https://github.com/wentin/underlineJS
+
 # Misc. Links
 
 - [Fontend Tools](https://github.com/moklick/frontend-stuff)
