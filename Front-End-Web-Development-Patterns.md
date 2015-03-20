@@ -10,6 +10,7 @@ This page is a collection of the tools and practices I'd like to use for the doc
 - [7 Habits of Highly Effective Media Queries](http://bradfrost.com/blog/post/7-habits-of-highly-effective-media-queries/)
 - [Font Size Idea: px at the Root, rem for Components, em for Text Elements](https://css-tricks.com/rems-ems/)
 - [Flexbox... using it for cards interface?](http://www.chriswrightdesign.com/experiments/using-flexbox-today/)
+- [initial scale=1](https://css-tricks.com/probably-use-initial-scale1/)
 
 # Misc. Links
 
