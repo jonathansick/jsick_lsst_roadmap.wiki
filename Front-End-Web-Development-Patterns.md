@@ -17,7 +17,7 @@ This page is a collection of the tools and practices I'd like to use for the doc
 - [type.js](http://typejs.org)
 - Descender-aware underlines
   * [SmartUnderlines](https://eager.io/showcase/SmartUnderline/)
-  * [underline.js](https://github.com/wentin/underlineJS
+  * [underline.js](https://github.com/wentin/underlineJS)
 
 # Misc. Links
 
@@ -26,6 +26,7 @@ This page is a collection of the tools and practices I'd like to use for the doc
 - [Implementing Responsive Images. Web Ahead #99](http://thewebahead.net/99)
 - [Web technology review for SUI](https://confluence.lsstcorp.org/display/DM/Web+Technologies)
 - [Use BrowserSync.io in a Gulp toolchain for cross-device testing](http://www.browsersync.io)
+- [Use Bower to manage third party front end libraries)[https://css-tricks.com/whats-great-bower/]
 
 # Testing
 
