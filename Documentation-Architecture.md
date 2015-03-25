@@ -26,6 +26,8 @@
 - **Citation guidance.** Stack documentation should make it clear how to cite both the stack as a whole, and the individual algorithms inside the stack.
     - The documentatiom itself must be citable, so we should provide citation guidelines.
 - **Search.** Sphinx provides build-in client search; should we also provide fast server-side search with [ElasticSearch](http://www.elastic.co), or similar?
+    * [Exploring Elasticsearch interview with GitHub](http://exploringelasticsearch.com/github_interview.html)
+    * [Elasticsearch Quick-Start Book](https://leanpub.com/elasticsearch-quick-start)
 
 # Unsolved Problems
 
