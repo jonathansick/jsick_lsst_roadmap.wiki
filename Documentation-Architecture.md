@@ -25,6 +25,7 @@
 - **Crowd sourcing improvements.** A user should be able to report issues with the docs from the docs. For example, one could highlight a passage, an icon appears that lets the user fill out a form to quickly submit a ticket to revise the docs.
 - **Citation guidance.** Stack documentation should make it clear how to cite both the stack as a whole, and the individual algorithms inside the stack.
     - The documentatiom itself must be citable, so we should provide citation guidelines.
+- **Search.** Sphinx provides build-in client search; should we also provide fast server-side search with [ElasticSearch](http://www.elastic.co), or similar?
 
 # Unsolved Problems
 
