@@ -32,6 +32,7 @@ This page is a collection of the tools and practices I'd like to use for the doc
 - [Use BrowserSync.io in a Gulp toolchain for cross-device testing](http://www.browsersync.io)
 - [Use Bower to manage third party front end libraries](https://css-tricks.com/whats-great-bower/)
 - [Harry Roberts: Performance for front-end developers and designers](http://csswizardry.com/2013/01/front-end-performance-for-web-designers-and-front-end-developers/)
+- [Modular Scale visualization tool for typography](http://www.modularscale.com)
 
 # Testing
 
