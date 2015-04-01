@@ -23,6 +23,7 @@ This page is a collection of the tools and practices I'd like to use for the doc
 - Descender-aware underlines
   * [SmartUnderlines](https://eager.io/showcase/SmartUnderline/)
   * [underline.js](https://github.com/wentin/underlineJS)
+- [responsible.js](http://davidwells.tv/code/responsible/) to allow users to toggle to desktop layout from mobile.
 
 # Misc. Links
 
