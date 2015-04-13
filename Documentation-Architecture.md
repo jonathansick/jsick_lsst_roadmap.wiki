@@ -72,6 +72,11 @@ The [OpenStack docs](http://docs.openstack.org) may be a good example of how to 
 - [O'Reilly: Workflow for authorizing with ipython notebooks (Atlas)](http://odewahn.github.io/publishing-workflows-for-jupyter)
 - [O'Reilly Atlas technical writing/editing/publishing platform](https://atlas.oreilly.com)
 - [KaTeX is a faster web math rendering engine than MathML](https://khan.github.io/KaTeX/)
+- Rust is doing some awesome things with community and documentation. We could learn and steal from what they're doing
+  - [ChangeLog #151](https://thechangelog.com/151/) with Steve Klabnik and Yehuda Katz. Steve is their point man for documentation and community. They talk about how they're marketing a six-week continuous release cycle after 1.0, how they're building the documentation, and how they're curating their community forums (including Discourse instances).
+  - [Rust by Example](http://rustbyexample.com) is a [GitBook](https://www.gitbook.com). I love its sidebar layout with reading history checkmarks.
+  - [Rust Book](https://doc.rust-lang.org/book/) by Steve Klabnick.
+  - [Public Discourse](http://users.rust-lang.org/) and [internal Discourse](http://internals.rust-lang.org/)
 
 
 # Notes from talks and blog posts
