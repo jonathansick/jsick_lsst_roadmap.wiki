@@ -15,6 +15,7 @@ This page is a collection of the tools and practices I'd like to use for the doc
 - [GitHub's SCSS toolkit](http://primercss.io)
 - [Stateful Themeing](https://speakerdeck.com/csswizardry/4half-methods-for-theming-in-s-css) can be used to give each 'product' its own documentation theming.
 - [@-import: a set of Sass plugins](https://github.com/at-import)
+- [Colors](http://clrs.cc/). Some nice default colors.
 
 
 # JavaScript
