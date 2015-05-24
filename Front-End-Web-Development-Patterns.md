@@ -17,6 +17,7 @@ This page is a collection of the tools and practices I'd like to use for the doc
 - [@-import: a set of Sass plugins](https://github.com/at-import)
 - [Colors](http://clrs.cc/). Some nice default colors.
 - [Tabbed interfaces without JavaScript](http://alistapart.com/article/radio-controlled-web-design)
+- [Solved by Flexbox](http://philipwalton.github.io/solved-by-flexbox/])
 
 # JavaScript
 
