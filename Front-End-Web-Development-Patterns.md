@@ -40,6 +40,7 @@ This page is a collection of the tools and practices I'd like to use for the doc
 - [Modular Scale visualization tool for typography](http://www.modularscale.com)
 - [Use **Web Components** for interactive elements, like search, or changing versions/branches](https://www.polymer-project.org/0.5/)
 - [Use tenon.io's grunt/gulp plugin for accessibility linting](http://joe-watkins.io/accessibility/getting-started-with-grunt-tenon-client/)
+- [Code for America's style guide](http://style.codeforamerica.org/)
 
 # Testing
 
