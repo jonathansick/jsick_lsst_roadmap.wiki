@@ -77,6 +77,7 @@ The [OpenStack docs](http://docs.openstack.org) may be a good example of how to 
   - [Rust by Example](http://rustbyexample.com) is a [GitBook](https://www.gitbook.com). I love its sidebar layout with reading history checkmarks.
   - [Rust Book](https://doc.rust-lang.org/book/) by Steve Klabnick.
   - [Public Discourse](http://users.rust-lang.org/) and [internal Discourse](http://internals.rust-lang.org/)
+- [Teach, don't tell](http://stevelosh.com/blog/2013/09/teach-dont-tell/) — an epic blog post by Steve Losh on effective documentation.
 
 
 # Notes from talks and blog posts
