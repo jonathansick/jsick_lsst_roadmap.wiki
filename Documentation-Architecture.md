@@ -80,6 +80,7 @@ The [OpenStack docs](http://docs.openstack.org) may be a good example of how to 
 - [Teach, don't tell](http://stevelosh.com/blog/2013/09/teach-dont-tell/) — an epic blog post by Steve Losh on effective documentation.
 - [sphinxcontrib.httpdomain](https://pythonhosted.org/sphinxcontrib-httpdomain/) for marking up RESTful APIs. Supports reflection of flask apps too, effectively providing an 'autodoc' for REST.
 - [write-good](https://github.com/btford/write-good) a naive linter for english prose. Written in node.js. Also works on the command line.
+- [jsdoc-for-sphinx](https://github.com/debrouwere/jsdoc-for-sphinx)
 
 # Notes from talks and blog posts
 
